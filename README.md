@@ -1,5 +1,6 @@
-## Ex. No: 5  VLAN Configuration Using a Managed Switch
-Date:
+# Date: 29.07.2026
+# Ex. No: 4  VLAN Configuration Using a Managed Switch
+
 ________________________________________
 # Objective
 To configure Virtual Local Area Networks (VLANs) on a managed switch and verify that hosts within the same VLAN can communicate while others cannot.
@@ -15,7 +16,8 @@ Description:<br>
 •	PC0 and PC1 are assigned to VLAN 10.<br>
 •	PC2 and PC3 are assigned to VLAN 20.<br>
 •	All PCs are connected to different ports on the same switch.<br>
-(Insert screenshot of your Packet Tracer setup here)<br>
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/b295b6a5-eef4-40d5-8c14-31ba2407de25" />
+
 ________________________________________
 # IP Addressing Table
 Device	VLAN	IP Address	Subnet Mask	Port<br>
@@ -61,9 +63,19 @@ Switch(config-if-range)# exit<br>
 ________________________________________
 # Output (Screenshots)
 •	VLAN configuration on switch<br>
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/a4904895-aabf-4316-a38c-7a8262fd0832" />
+
 •	PC IP settings<br>
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/0d7e1513-aeac-4f02-a220-77d66bd92184" />
+
 •	Successful ping between PCs in the same VLAN<br>
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/6b0bb4d5-a960-4b01-a4fb-faeffb0291c8" />
+
 •	Failed ping between PCs in different VLANs<br>
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/76ce8485-1cbf-42de-8ff6-85fa82bb8ffb" />
+
+
+
 ________________________________________
 # Result
 Successfully created and configured VLANs on a managed switch. Verified that only PCs within the same VLAN could communicate with each other.
