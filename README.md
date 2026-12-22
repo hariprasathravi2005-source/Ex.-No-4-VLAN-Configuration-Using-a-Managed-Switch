@@ -1,4 +1,3 @@
-# Date: 29.07.2026
 # Ex. No: 4  VLAN Configuration Using a Managed Switch
 
 ________________________________________
